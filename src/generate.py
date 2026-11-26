@@ -46,7 +46,7 @@ def generate(
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 VOCAB_PATH = PROJECT_ROOT / 'data' / 'processed' / 'vocab.json'
-WEIGHTS_PATH = PROJECT_ROOT / 'checkpoints' / 'checkpoints_best_lstm.pth'
+WEIGHTS_PATH = PROJECT_ROOT / 'checkpoints' / 'best_lstm.pth'
 
 # потестируем
 if __name__ == "__main__":
